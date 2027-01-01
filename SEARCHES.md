@@ -25,3 +25,25 @@ Search strings reserved for coding studies in later runs (PLAN-1):
 - "AI ethics" course students effect
 - "generative AI literacy" intervention experiment
 - Teachable Machine OR LearningML OR "Machine Learning for Kids" OR Cognimates students study
+
+# Searches on 2027-01-01 (EDTECH-EVIDENCE-2027-01.md and PLAN-1 coding session 1)
+
+Evidence on edtech and AI tutors:
+15. randomized controlled trial AI tutor learning outcomes 2026 effect size students
+16. Bastani "Generative AI without guardrails can harm learning" PNAS GPT Tutor results
+17. World Bank Nigeria Edo GPT-4 after-school tutoring randomized 0.3 standard deviations De Simone
+18. meta-analysis generative AI learning performance critique "effect in search of a cause" OR "inflated" design randomized only ChatGPT effect size 2026
+
+Prior art for the assisted-vs-unassisted question (found already done by others, so not pursued):
+19. meta-analysis generative AI learning moderator outcome measured with AI access vs without AI assisted performance unassisted test
+20. "performance" versus "learning" ChatGPT meta-analysis students tested with AI available inflates effect size coded moderator 2026
+
+Prior-art re-check for PLAN-1 (no design-stratified, bias-corrected estimate for teaching about AI found):
+21. AI literacy intervention meta-analysis research design moderator quasi-experimental pre-post publication bias PET-PEESE
+
+Coding searches:
+22. "AI literacy" quasi-experimental control group students posttest means standard deviations 2025 open access mdpi OR frontiers
+23. machine learning education middle school "control group" randomized study AI concepts knowledge test results arXiv 2025 2026 effect size
+24. "AI literacy" one-group pretest posttest students paired t-test mean SD knowledge test curriculum 2025 arxiv OR pmc OR mdpi
+25. DAILy curriculum MIT middle school AI literacy pre post results Lee Ali Zhang SIGCSE 2021 knowledge assessment
+26. arxiv 2025 AI literacy workshop high school students pre-test post-test knowledge scores mean standard deviation Wilcoxon generative AI how LLMs work
